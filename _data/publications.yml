@@ -1,3 +1,8 @@
+- year: 2027
+  title: 'ReDiffuse: Rotation-Equivariant Diffusion Model for Multi-Focus Image Fusion'
+  authors: Bo Li, Tingting Bao, Lingling Zhang, Xinyu Zhang, Weiping Fu, Jun Liu
+  venue: AAAI 2027
+  classification: CCF-A
 - year: 2026
   title: 'LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification'
   authors: Yanrui Wu, Lingling Zhang, Xinyu Zhang, Jiayu Chang, Pengyu Li, Xu Jiang, Jingtao Hu, Jun Liu
@@ -42,11 +47,6 @@
   classification: CCF-A
   selected: true
   selected_order: 2
-- year: 2027
-  title: 'ReDiffuse: Rotation-Equivariant Diffusion Model for Multi-Focus Image Fusion'
-  authors: Bo Li, Tingting Bao, Lingling Zhang, Xinyu Zhang, Weiping Fu, Jun Liu
-  venue: AAAI 2027
-  classification: CCF-A
 - year: 2026
   title: Correspondence Coverage Matters for Multi-Modal Dataset Distillation
   authors: Zhuohang Dang, Minnan Luo, Chengyou Jia, Hangwei Qian, Xinyu Zhang, Xiaojun Chang, Ivor Tsang
