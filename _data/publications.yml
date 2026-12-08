@@ -42,10 +42,10 @@
   classification: CCF-A
   selected: true
   selected_order: 2
-- year: 2026
+- year: 2027
   title: 'ReDiffuse: Rotation-Equivariant Diffusion Model for Multi-Focus Image Fusion'
   authors: Bo Li, Tingting Bao, Lingling Zhang, Xinyu Zhang, Weiping Fu, Jun Liu
-  venue: AAAI 2026
+  venue: AAAI 2027
   classification: CCF-A
 - year: 2026
   title: Correspondence Coverage Matters for Multi-Modal Dataset Distillation
